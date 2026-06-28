@@ -46,6 +46,7 @@ lesson-02-product-shell
 lesson-03-chat-ui
 lesson-04-chat-state
 lesson-05-mock-runtime
+lesson-06-openai-api
 ```
 
 ## 文档
@@ -56,6 +57,7 @@ lesson-05-mock-runtime
 - [第三课：聊天界面](docs/blogs/lesson-03-chat-ui.md)
 - [第四课：聊天状态](docs/blogs/lesson-04-chat-state.md)
 - [第五课：Mock Runtime](docs/blogs/lesson-05-mock-runtime.md)
+- [第六课：OpenAI API](docs/blogs/lesson-06-openai-api.md)
 
 ## 本地运行
 

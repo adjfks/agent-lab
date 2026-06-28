@@ -1,7 +1,7 @@
 "use client";
 
 import { create } from "zustand";
-import { runMockAgent } from "@/features/agents/runtime/mock-agent-runtime";
+import { runApiAgent } from "@/features/agents/runtime/api-agent-runtime";
 import type { ChatMessage } from "@/features/chat/types";
 
 type ChatState = {
@@ -54,7 +54,7 @@ export const useChatStore = create<ChatState>((set, get) => ({
     }));
 
     try {
-      const result = await runMockAgent({ userMessage: content });
+      const result = await runApiAgent({ userMessage: content });
       const assistantMessage: ChatMessage = {
         id: createMessageId(),
         role: "assistant",
