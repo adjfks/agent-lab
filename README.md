@@ -43,6 +43,7 @@ lesson-01-project-setup
 ```txt
 lesson-01-project-setup
 lesson-02-product-shell
+lesson-03-chat-ui
 ```
 
 ## 文档
@@ -50,6 +51,7 @@ lesson-02-product-shell
 - [课程总纲](docs/syllabus.md)
 - [第一课：项目初始化](docs/blogs/lesson-01-project-setup.md)
 - [第二课：产品外壳](docs/blogs/lesson-02-product-shell.md)
+- [第三课：聊天界面](docs/blogs/lesson-03-chat-ui.md)
 
 ## 本地运行
 
