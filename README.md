@@ -44,6 +44,7 @@ lesson-01-project-setup
 lesson-01-project-setup
 lesson-02-product-shell
 lesson-03-chat-ui
+lesson-04-chat-state
 ```
 
 ## 文档
@@ -52,6 +53,7 @@ lesson-03-chat-ui
 - [第一课：项目初始化](docs/blogs/lesson-01-project-setup.md)
 - [第二课：产品外壳](docs/blogs/lesson-02-product-shell.md)
 - [第三课：聊天界面](docs/blogs/lesson-03-chat-ui.md)
+- [第四课：聊天状态](docs/blogs/lesson-04-chat-state.md)
 
 ## 本地运行
 
