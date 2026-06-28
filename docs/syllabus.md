@@ -9,7 +9,7 @@
 | 课次 | 分支 | 主题 | 核心知识点 | 本课产出 |
 | --- | --- | --- | --- | --- |
 | 01 | `lesson-01-project-setup` | 项目初始化 | Next.js App Router、TypeScript、Tailwind、项目结构 | 可运行的应用骨架 |
-| 02 | `lesson-02-product-shell` | 产品外壳 | Agent 产品信息架构、导航、布局分区 | 侧边栏、主工作区、设置入口 |
+| 02 | `lesson-02-product-shell` | 产品外壳 | App Shell、导航 landmark、工作区、Inspector | 可复用布局组件 |
 | 03 | `lesson-03-chat-ui` | 聊天界面 | message role、输入区、消息气泡、空状态 | 静态 Chat UI |
 | 04 | `lesson-04-chat-state` | 聊天状态 | Zustand、session、message、pending state | 本地可交互聊天 |
 | 05 | `lesson-05-mock-runtime` | Mock Runtime | Agent 输入输出协议、模拟流式响应 | 不依赖 API 的演示 Agent |

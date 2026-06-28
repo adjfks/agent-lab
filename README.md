@@ -38,16 +38,18 @@ lesson-01-project-setup
       -> lesson-04-chat-state
 ```
 
-第一课分支：
+当前已完成分支：
 
 ```txt
 lesson-01-project-setup
+lesson-02-product-shell
 ```
 
 ## 文档
 
 - [课程总纲](docs/syllabus.md)
 - [第一课：项目初始化](docs/blogs/lesson-01-project-setup.md)
+- [第二课：产品外壳](docs/blogs/lesson-02-product-shell.md)
 
 ## 本地运行
 
