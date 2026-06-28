@@ -45,6 +45,7 @@ lesson-01-project-setup
 lesson-02-product-shell
 lesson-03-chat-ui
 lesson-04-chat-state
+lesson-05-mock-runtime
 ```
 
 ## 文档
@@ -54,6 +55,7 @@ lesson-04-chat-state
 - [第二课：产品外壳](docs/blogs/lesson-02-product-shell.md)
 - [第三课：聊天界面](docs/blogs/lesson-03-chat-ui.md)
 - [第四课：聊天状态](docs/blogs/lesson-04-chat-state.md)
+- [第五课：Mock Runtime](docs/blogs/lesson-05-mock-runtime.md)
 
 ## 本地运行
 

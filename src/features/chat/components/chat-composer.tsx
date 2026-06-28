@@ -6,6 +6,7 @@ import { useChatStore } from "@/features/chat/store/chat-store";
 
 export function ChatComposer() {
   const input = useChatStore((state) => state.input);
+  const isGenerating = useChatStore((state) => state.isGenerating);
   const setInput = useChatStore((state) => state.setInput);
   const sendMessage = useChatStore((state) => state.sendMessage);
 
@@ -27,12 +28,13 @@ export function ChatComposer() {
           rows={1}
           value={input}
           onChange={(event) => setInput(event.target.value)}
+          disabled={isGenerating}
         />
         <button
           className="flex size-9 shrink-0 items-center justify-center rounded-md bg-primary text-primary-foreground transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50"
           type="submit"
           aria-label="Send message"
-          disabled={!input.trim()}
+          disabled={!input.trim() || isGenerating}
         >
           <SendHorizonal size={16} aria-hidden="true" />
         </button>

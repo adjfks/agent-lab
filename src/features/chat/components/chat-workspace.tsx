@@ -6,6 +6,7 @@ import { useChatStore } from "@/features/chat/store/chat-store";
 
 export function ChatWorkspace() {
   const messages = useChatStore((state) => state.messages);
+  const isGenerating = useChatStore((state) => state.isGenerating);
 
   return (
     <section className="flex min-h-[560px] flex-col rounded-lg border border-border bg-panel">
@@ -16,7 +17,7 @@ export function ChatWorkspace() {
         </div>
       </div>
 
-      <MessageList messages={messages} />
+      <MessageList messages={messages} isGenerating={isGenerating} />
       <ChatComposer />
     </section>
   );
